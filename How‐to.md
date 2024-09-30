@@ -1,4 +1,4 @@
-`nextgame` is a simple website that helps groups to organize recurring events, such as football games, where it's necessary to know who will or will not show up.
+`nextgame` is a [simple website](https://nextgame.aquarhead.workers.dev/) that helps groups to organize recurring events, such as football games, where it's necessary to know who will or will not show up.
 
 ## Basic Usage
 
@@ -74,5 +74,5 @@ Also note currently it does not automatically create new games, so after every e
 
 All data so far are all stored as plain text in Cloudflare KV (that I can see), but you can totally use pseudo names. Otherwise you can also simply host your own copies, this piece of software is [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) forever.
 
-That said, I have [it](https://nextgame.aquarhead.workers.dev/) hosted on Cloudflare Workers under the Free plan, which obviously has a quota. If this sees any degree of (legit) increased use I plan to pay for a higher plan (up to a certain amount), but there is no plan to charge anything. I wish all support simply goes to [the Icelandic Association for Search and Rescue](https://www.icesar.com/en/support-us). (Or you can simply host on your own)
+That said, I have [a public version](https://nextgame.aquarhead.workers.dev/) hosted on Cloudflare Workers under the Free plan, which obviously has a quota. If this sees any degree of (legit) increased use I plan to pay for a higher plan (up to a certain amount), but there is no plan to charge anything. I wish all support simply goes to [the Icelandic Association for Search and Rescue](https://www.icesar.com/en/support-us). (Or you can simply host on your own)
 
