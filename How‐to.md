@@ -68,7 +68,7 @@ For example, if your game is at 11:00 every Sunday, then you probably want to se
 
 Note you should also set the correct Timezone (though only UTC has been tested so far)
 
-Also note currently it does not automatically create new games, so after every expire the first player to visit the public team page needs to create it.
+Also note currently it does not automatically create new games, so after every expire the first player to visit the public team page needs to create the next (next)game.
 
 ## Privacy & "Pricing"
 
