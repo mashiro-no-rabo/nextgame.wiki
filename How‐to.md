@@ -58,18 +58,6 @@ People can also add any text comments if necessary:
 
 <img width="419" alt="image" src="https://github.com/user-attachments/assets/54aa9245-2cc2-4688-99c0-e9fec09dd438">
 
-## Automatically expire the game
-
-To lighten administrative load, `nextgame` currently uses "cron" to automatically expire games. **IMPORTANT NOTE** 1) it does not affect game created before the cron is configured, and 2) the game will be deleted at the next trigger time according to the configured cron expression, so make sure it's **AFTER** the game finishes so you still have access to it before the game starts :)
-
-For example, if your game is at 11:00 every Sunday, then you probably want to set the expire to be at 13:00:
-
-<img width="377" alt="image" src="https://github.com/user-attachments/assets/6ad2c6db-86c4-4407-b081-010b56103ac3">
-
-Note you should also set the correct Timezone (though only UTC has been tested so far)
-
-Also note currently it does not automatically create new games, so after every expire the first player to visit the public team page needs to create the next (next)game.
-
 ## Privacy & "Pricing"
 
 All data so far are all stored as plain text in Cloudflare KV (that I can see), but you can totally use pseudo names. Otherwise you can also simply host your own copies, this piece of software is [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) forever.
